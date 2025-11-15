@@ -1,19 +1,19 @@
 function upDate(previewPic) {
-    // 1) Changer l'image de fond de la div avec l'ID "image"
+    // Update background image
     document.getElementById("image").style.backgroundImage = "url('" + previewPic.src + "')";
     
-    // 2) Changer le texte de la div avec l'ID "image" en utilisant le texte alt de l'image survolée
+    // Update text content with alt text
     document.getElementById("image").innerHTML = previewPic.alt;
     
     console.log("Image updated: " + previewPic.alt);
 }
 
 function unDo() {
-    // 1) Réinitialiser l'image de fond de la div avec l'ID "image" à l'état original
+    // Reset background image
     document.getElementById("image").style.backgroundImage = "url('')";
     
-    // 2) Réinitialiser le texte de la div avec l'ID "image" au texte d'origine
-    document.getElementById("image").innerHTML = "Hover over an image below to display here.";
+    // Reset text content to original
+    document.getElementById("image").innerHTML = "<p>Explore our beautiful gallery of nature and urban landscapes. Hover over or focus on any image below to see it displayed here with a detailed description.</p>";
     
     console.log("Image reset to default");
 }
@@ -21,15 +21,15 @@ function unDo() {
 function init() {
     console.log("Page loaded - initializing gallery");
     
-    // Récupérer toutes les images avec la classe 'preview'
+    // Get all preview images
     var images = document.getElementsByClassName('preview');
     
-    // Boucle for pour parcourir chaque image
+    // Loop through each image
     for (var i = 0; i < images.length; i++) {
-        // Ajouter l'attribut tabindex pour permettre la navigation au clavier
+        // Add tabindex for keyboard navigation
         images[i].setAttribute('tabindex', '0');
         
-        // Ajouter les écouteurs d'événements onfocus et onblur
+        // Add focus and blur event listeners
         images[i].addEventListener('focus', function() {
             upDate(this);
         });

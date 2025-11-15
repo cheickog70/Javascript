@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Photo Gallery</title>
     <link rel="stylesheet" href="css/gallery.css">
     <script src="js/gallery.js"></script>
@@ -9,20 +10,40 @@
 <body onload="init()">
     
     <div id="image">
-        Hover over an image below to display here.
+        <p>Explore our beautiful gallery of nature and urban landscapes. Hover over or focus on any image below to see it displayed here with a detailed description.</p>
     </div>
     
-    <img class="preview" alt="City Skyline" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" onmouseover="upDate(this)" onmouseout="unDo()">
-    
-    <img class="preview" alt="Northern Lights" src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" onmouseover="upDate(this)" onmouseout="unDo()">
-    
-    <img class="preview" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Beautiful Landscape" onmouseover="upDate(this)" onmouseout="unDo()">
+    <div class="gallery-container">
+        <figure>
+            <img class="preview" alt="Majestic Mountain Range" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" onmouseover="upDate(this)" onmouseout="unDo()">
+            <figcaption>Majestic Mountain Range</figcaption>
+        </figure>
+        
+        <figure>
+            <img class="preview" alt="Tropical Beach Paradise" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" onmouseover="upDate(this)" onmouseout="unDo()">
+            <figcaption>Tropical Beach Paradise</figcaption>
+        </figure>
+        
+        <figure>
+            <img class="preview" alt="Enchanted Forest Path" src="https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" onmouseover="upDate(this)" onmouseout="unDo()">
+            <figcaption>Enchanted Forest Path</figcaption>
+        </figure>
 
-    <img class="preview" alt="Mountain Landscape" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" onmouseover="upDate(this)" onmouseout="unDo()">
-    
-    <img class="preview" alt="Beach Sunset" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" onmouseover="upDate(this)" onmouseout="unDo()">
-    
-    <img class="preview" alt="Forest Path" src="https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" onmouseover="upDate(this)" onmouseout="unDo()">
+        <figure>
+            <img class="preview" alt="Modern City Skyline" src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" onmouseover="upDate(this)" onmouseout="unDo()">
+            <figcaption>Modern City Skyline</figcaption>
+        </figure>
+        
+        <figure>
+            <img class="preview" alt="Aurora Borealis Display" src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" onmouseover="upDate(this)" onmouseout="unDo()">
+            <figcaption>Aurora Borealis Display</figcaption>
+        </figure>
+        
+        <figure>
+            <img class="preview" alt="Serene Lake Reflection" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" onmouseover="upDate(this)" onmouseout="unDo()">
+            <figcaption>Serene Lake Reflection</figcaption>
+        </figure>
+    </div>
 
 </body>
 </html>
